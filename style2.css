@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+body {
+  line-height: 1.6;
+  background: #50cceb;
+  color: #000000;
+}
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #333;
+  padding: 15px;
+  text-align: center;
+  z-index: 1000;
+}
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  color: #ff9800;
+}
+section {
+  padding: 60px 20px;
+  min-height: auto;
+}
+#skills {
+  margin-bottom: 0px;
+}
+section {
+  margin-bottom: 0px;
+}
+section h2 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+section h3 {
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+#home {
+  background: #222;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+#home h1 {
+  font-size: 3em;
+  margin: 10px 0;
+}
+#home p {
+  font-size: 1.2em;
+}
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #e29016;
+  margin-bottom: 30px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2em;
+  color: #222;
+}
+.skills, .projects, .education, .certifications, .contact {
+  max-width: 700px;
+  margin: auto;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+ul li {
+  background: #fff;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.contact-info {
+  display: grid;
+  grid-template-columns: 120px auto;
+  justify-content: center;
+  gap: 8px 15px;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+.contact-info div {
+  margin: 5px 0;
+}
+.contact a {
+  color: #6614e1;
+  text-decoration: none;
+}
+.contact a:hover {
+  text-decoration: underline;
+}
+footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
